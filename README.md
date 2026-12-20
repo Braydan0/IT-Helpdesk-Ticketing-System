@@ -12,7 +12,7 @@ A practical IT support portfolio project for recording, prioritising, assigning 
 
 ## Project files
 
-- [Excel workbook (.xlsx)](01%20-%20Excel%20Workbook/IT%20Helpdesk%20Ticketing%20System%20-%20Corrected.xlsx)
+- [Excel workbook (.xlsx)](01%20-%20Excel%20Workbook/IT%20Helpdesk%20Ticketing%20System.xlsx)
 - [Project overview (.pdf)](03%20-%20Documentation/IT%20Helpdesk%20Ticketing%20System%20-%20Project%20Overview.pdf)
 - [Editable project overview (.docx)](03%20-%20Documentation/IT%20Helpdesk%20Ticketing%20System%20-%20Project%20Overview.docx)
 - [Workbook previews](02%20-%20Screenshots)
