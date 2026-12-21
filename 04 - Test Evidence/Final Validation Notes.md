@@ -6,7 +6,7 @@
 
 ## Original testing
 
-The [original test evidence report](04%20-%20Test%20Evidence.docx) records seven manual functional checks on 16 December 2026 with seven reported passes and no reported failures. The [original captures](Original%20Screenshots) show that earlier workbook version. They have been retained unchanged; the earlier chart ranges included breakdown totals and were subsequently corrected.
+The [original test evidence report](04%20-%20Test%20Evidence.docx) records seven manual functional checks on 16 December 2026, with seven reported passes and no reported failures. The earlier chart ranges included breakdown totals and were subsequently corrected. Updated workbook previews are available in the [Screenshots folder](../02%20-%20Screenshots/).
 
 ## Corrected workbook checks
 
